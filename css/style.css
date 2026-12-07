@@ -1,1 +1,185 @@
+/* custom styles and design tokens */
+
+/* DESIGN TOKENS */
+:root{
+    /* colours */
+    --navy: #121b3b;
+    --bg: #f5f7fb;
+    --surface: #FFFFFF;
+    ---grey: #6B7280;
+    --border: #E4E7EC;
+    --light-blue: #9AE6FF;
+
+    /* spacing and radius */ 
+    --radius: 20px;
+    --space-md: 24;
+    --space-lg: 32px;
+
+    /* override Bootstrap's primary theme with navy */
+  --bs-primary-base: var(--navy);
+  --bs-primary-bg: var(--navy);
+  --bs-primary-fg: var(--navy);
+  --bs-primary-border: var(--navy);
+  --bs-primary-contrast: #FFFFFF;
+}
+
+/* dark mode: darker background, lighter text and accents */
+[data-bs-theme = "dark"] {
+  --bg: #0E1325;
+  --surface: #1A2140;
+  --grey: #B4BAC7;
+  --border: #2E3657;
+  --bs-primary-bg: var(--light-blue);
+  --bs-primary-fg: var(--light-blue);
+  --bs-primary-border: var(--light-blue);
+  --bs-primary-contrast: var(--navy);
+}
+
+body {
+  background-color: var(--bg);
+}
+
+/* Visible keyboard focus on links and buttons */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--light-blue);
+  outline-offset: 2px;
+}
+
+
+/* NAVIGATION BAR */
+.site-navbar {
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+/* active page link: bold so visitors know where they are */
+.nav-link.active {
+  font-weight: 600;
+  color: var(--bs-primary-fg);
+}
+
+
+/* HERO & ABOUT CARDS (index.html) */
+.hero {
+  padding: var(--space-lg);
+  background-color: var(--navy);
+  color: #FFFFFF;
+  border-radius: var(--radius);
+}
+
+.hero-text {
+  color: #D3D8E4;
+  margin-bottom: var(--space-md);
+}
+
+/* white button on the navy hero */
+.hero-btn {
+  background-color: #FFFFFF;
+  color: var(--navy);
+}
+
+.about-card,
+.side-card {
+  padding: var(--space-md);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+
+/* PROJECT CARDS */
+.project-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* card meta row: custom flexbox (category on the left, year on the right) */
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: var(--grey);
+  font-size: 14px;
+}
+
+
+/* DETAIL & CONTACT PAGES */
+.lead-text {
+  font-size: 18px;
+  color: var(--grey);
+}
+
+.meta-list dt {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+.meta-list dd {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+
+/* AT A GLANCE BLOCK: custom CSS grid, 2 columns of stats */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--bs-primary-fg);
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--grey);
+}
+
+
+/* FOOTER */
+.site-footer {
+  padding: var(--space-md) 0;
+  border-top: 1px solid var(--border);
+  color: var(--grey);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.social-links a {
+  color: inherit;
+}
+
 
