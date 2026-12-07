@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Shared navbar: links sit in a drawer on small screens -->
+  <header>
+    <nav class="navbar lg:navbar-expand site-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mei Lun Tan</a>
+
+        <div class="d-flex align-items-center gap-2 lg:order-last">
+          <button type="button" class="btn-outline theme-primary btn-sm" id="themeToggle" aria-pressed="false">Dark mode</button>
+          <span class="badge badge-subtle theme-primary">Saved: <span id="savedCount">0</span></span>
+          <button type="button" class="navbar-toggler" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <dialog class="lg:drawer drawer-end" id="navDrawer">
+          <div class="drawer-header">
+            <h2 class="drawer-title h6 mb-0">Menu</h2>
+            <button type="button" class="btn-close" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Close menu"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav lg:ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="detail.html">Case Study</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <div class="row g-4">
+
+      <!-- Contact form: 7 columns on medium screens and up -->
+      <section class="col-12 md:col-7">
+        <h1>Contact Me</h1>
+        <p class="lead-text">Have a question about my work or an opportunity to share? Send me a message.</p>
+
+        <form id="contactForm" class="side-card">
+          <div class="row g-3">
+            <div class="form-field col-12 sm:col-6">
+              <label class="form-label" for="firstName">First name</label>
+              <input type="text" class="form-control" id="firstName" name="firstName" required>
+            </div>
+            <div class="form-field col-12 sm:col-6">
+              <label class="form-label" for="lastName">Last name</label>
+              <input type="text" class="form-control" id="lastName" name="lastName" required>
+            </div>
+            <div class="form-field col-12">
+              <label class="form-label" for="email">Email</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="form-field col-12">
+              <label class="form-label" for="topic">Topic</label>
+              <select class="form-control" id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option value="internship">Internship opportunity</option>
+                <option value="project">Question about a project</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="form-field col-12">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="5" maxlength="500" required aria-describedby="charCount"></textarea>
+              <p class="form-text" id="charCount" aria-live="polite">0 / 500 characters</p>
+            </div>
+            <div class="col-12 d-flex align-items-center gap-2">
+              <input type="checkbox" class="check" id="consent" name="consent" required>
+              <label for="consent">I agree to be contacted by email about my message.</label>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-solid theme-primary">Send</button>
+            </div>
+          </div>
+          <p id="formMessage" class="alert theme-success mt-3" role="status" hidden>Thank you! Your message has been sent.</p>
+        </form>
+      </section>
+
+      <!-- Sidebar: 5 columns on medium screens and up -->
+      <aside class="col-12 md:col-5">
+        <div class="side-card">
+          <h2 class="h5">Other ways to reach me</h2>
+          <dl class="meta-list">
+            <dt>Email</dt>
+            <dd><a href="mailto:meilun.tan@mail.utoronto.ca">meilun.tan@mail.utoronto.ca</a></dd>
+            <dt>Location</dt>
+            <dd>Toronto, Ontario</dd>
+            <dt>Status</dt>
+            <dd>Open to Summer 2027 internships</dd>
+          </dl>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Shared footer: custom Flexbox layout (see style.css) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Mei Lun Tan</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="mailto:meilun.tan@mail.utoronto.ca">Email</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
