@@ -12,7 +12,91 @@
 </head>
 <body>
 
- 
+  <!-- Shared navbar: links sit in a drawer on small screens -->
+  <header>
+    <nav class="navbar lg:navbar-expand site-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mei Lun Tan</a>
+
+        <div class="d-flex align-items-center gap-2 lg:order-last">
+          <button type="button" class="btn-outline theme-primary btn-sm" id="themeToggle" aria-pressed="false">Dark mode</button>
+          <span class="badge badge-subtle theme-primary">Saved: <span id="savedCount">0</span></span>
+          <button type="button" class="navbar-toggler" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <dialog class="lg:drawer drawer-end" id="navDrawer">
+          <div class="drawer-header">
+            <h2 class="drawer-title h6 mb-0">Menu</h2>
+            <button type="button" class="btn-close" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Close menu"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav lg:ms-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="detail.html">Case Study</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- Hero: Bootstrap grid, 8 + 4 columns on medium screens and up -->
+    <section class="row g-4 mb-5">
+      <div class="col-12 md:col-8">
+        <div class="hero h-100">
+          <h1>Bridging business challenges and digital solutions.</h1>
+          <p class="hero-text">Digital Enterprise Management student at the University of Toronto, exploring how strategic thinking, technology, and human-centred design can improve business processes and create meaningful impact.</p>
+          <a class="btn-solid hero-btn" href="#projects">View my work</a>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-4">
+        <aside class="about-card h-100">
+          <h2 class="h4">About me</h2>
+          <p>Third-year student with a strong interest in business strategy, technology consulting, and digital transformation.</p>
+          <p><a href="contact.html">Get in touch</a></p>
+          <p class="badge badge-subtle theme-primary">Open to Summer 2027 internships</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Project cards: filled in by JavaScript from js/data.js -->
+    <section aria-labelledby="projects">
+      <h2 id="projects" class="mb-4">Selected Projects</h2>
+      <div class="row g-4" id="projectList"></div>
+    </section>
+  </main>
+
+  <!-- Project details dialog: filled in by JavaScript when a Details button is clicked -->
+  <dialog class="dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-header">
+      <h2 class="dialog-title h5" id="dialogTitle">Project</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+    </div>
+    <div class="dialog-body">
+      <p id="dialogMeta" class="fw-semibold"></p>
+      <p id="dialogText"></p>
+      <p id="dialogSkills"></p>
+      <a href="detail.html" id="dialogLink" class="btn-solid theme-primary" hidden>Read the full case study</a>
+    </div>
+  </dialog>
+
+  <!-- Shared footer: custom Flexbox layout (see style.css) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Mei Lun Tan</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="mailto:meilun.tan@mail.utoronto.ca">Email</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
