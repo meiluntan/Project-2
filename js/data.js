@@ -1,4 +1,4 @@
-// This file contains a list of portfolio projects used to render the cards in index.html
+// This file contains a list of projects used to render the cards in index.html
 
 const projects = [
     {
@@ -57,7 +57,7 @@ const projects = [
     },
     {
         id: 7,
-        title: "Biometric Welfare Registration in the Amazonas Region of Brazil",
+        title: "Biometric Welfare Registration in Brazil",
         category: "Speculative Design",
         description: "A speculative design project exploring possible futures of Brazil's biometric registration requirement for welfare.",
         image: "images/pic7.jpg",

@@ -31,7 +31,6 @@ function toggleTheme() {
     themeToggle.setAttribute("aria-pressed", "true");
   }
 }
-
 themeToggle.addEventListener("click", toggleTheme);
 
 
@@ -61,13 +60,12 @@ function renderProjects() {
       </div>
     `;
   }
-
   projectList.innerHTML = cardsHTML;
 }
 
 
 // Feature 3: Saved items counter
-// Saves or unsaves one project and updates the navbar badge
+// Saves or unsaves one project and updates the navigation bar badge
 function toggleSave(event) {
   const button = event.currentTarget;
 
@@ -82,7 +80,6 @@ function toggleSave(event) {
     button.classList.replace("btn-outline", "btn-solid");
     savedCount = savedCount + 1;
   }
-
   savedCountBadge.textContent = savedCount;
 }
 
@@ -149,7 +146,7 @@ function updateCharCount() {
   charCount.textContent = `${messageBox.value.length} / 500 characters`;
 }
 
-// Checks the form and shows a thank-you message (no backend)
+// Checks the form and shows a thank you message (no backend)
 function handleSubmit(event) {
   event.preventDefault();
 

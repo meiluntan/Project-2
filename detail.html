@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turtle Island Charity</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Shared navbar: links sit in a drawer on small screens -->
+  <header>
+    <nav class="navbar lg:navbar-expand site-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mei Lun Tan</a>
+
+        <div class="d-flex align-items-center gap-2 lg:order-last">
+          <button type="button" class="btn-outline theme-primary btn-sm" id="themeToggle" aria-pressed="false">Dark mode</button>
+          <span class="badge badge-subtle theme-primary">Saved: <span id="savedCount">0</span></span>
+          <button type="button" class="navbar-toggler" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <dialog class="lg:drawer drawer-end" id="navDrawer">
+          <div class="drawer-header">
+            <h2 class="drawer-title h6 mb-0">Menu</h2>
+            <button type="button" class="btn-close" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-label="Close menu"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav lg:ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="detail.html">Case Study</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- Title and lead text -->
+    <section class="mb-5">
+      <h1>Turtle Island Charity: Website Redevelopment Project</h1>
+      <p class="lead-text">A consulting project focused on redesigning Turtle Island Charity's website to improve user experience, strengthen digital engagement, and better communicate its mission.</p>
+    </section>
+
+    <div class="row g-4">
+
+      <!-- Main content: 8 columns on medium screens and up -->
+      <article class="col-12 md:col-8">
+
+        <section class="mb-5">
+          <h2>Project Challenge &amp; Solution</h2>
+          <p>Turtle Island Charity's website relied on dense text, which made its mandate and engagement opportunities difficult to find. The client wanted a professional, approachable redesign with real community imagery and content that is easy to scan.</p>
+          <p>Our consulting team divided the redesign by page, and I redesigned two pages:</p>
+          <ul>
+            <li><strong>Reconciliation Mandate:</strong> a concise mandate summary, an interactive timeline of ten key events (1497–2026), and a closing call-to-action section.</li>
+            <li><strong>ReconciliACTION:</strong> four ways to support the charity, financial and non-financial contribution sections, impact statistics, and a "Community Voices" testimonial carousel.</li>
+          </ul>
+        </section>
+
+        <!-- Media: two screenshots side by side on small screens and up -->
+        <section class="row g-3 mb-5">
+          <div class="col-12 sm:col-6">
+            <img src="images/timeline.png" class="img-fluid rounded border" alt="Interactive timeline on the redesigned Reconciliation Mandate page">
+          </div>
+          <div class="col-12 sm:col-6">
+            <img src="images/statistics.png" class="img-fluid rounded border" alt="Impact statistics section on the redesigned ReconciliACTION page">
+          </div>
+        </section>
+
+        <section class="mb-5">
+          <h2>Results &amp; Key Outcomes</h2>
+          <ul>
+            <li><strong>Launched on schedule:</strong> the redesigned website went live at the final client meeting, fully optimized for desktop and mobile.</li>
+            <li><strong>Refined through client feedback:</strong> both pages went through several iterations, shaped by regular client meetings.</li>
+          </ul>
+
+          <!-- Extra text shown or hidden by the Read more button (js/main.js) -->
+          <div id="moreText" hidden>
+            <ul>
+              <li><strong>Delivered complete project documentation:</strong> research-based design recommendations, a consolidated report of every prototype version, and Gantt charts comparing the original and final timelines.</li>
+            </ul>
+          </div>
+          <button type="button" class="btn-outline theme-primary btn-sm" id="readMoreBtn" aria-expanded="false" aria-controls="moreText">Read more</button>
+        </section>
+
+        <!-- FAQ accordion: Bootstrap 6 uses native details and summary -->
+        <section>
+          <h2>FAQ</h2>
+          <div class="accordion">
+            <details class="accordion-item" name="faq">
+              <summary class="accordion-header">What was my role?</summary>
+              <div class="accordion-body">I was the team lead on a four-person student consulting team, and I redesigned the Reconciliation Mandate and ReconciliACTION pages.</div>
+            </details>
+            <details class="accordion-item" name="faq">
+              <summary class="accordion-header">Which tools did we use?</summary>
+              <div class="accordion-body">The client's website is built on Wix, so we designed and built the new pages directly in the Wix editor.</div>
+            </details>
+            <details class="accordion-item" name="faq">
+              <summary class="accordion-header">How did we work with the client?</summary>
+              <div class="accordion-body">We met with the client regularly, moving from research to prototypes, then implementation and testing.</div>
+            </details>
+          </div>
+        </section>
+      </article>
+
+      <!-- Sidebar: 4 columns on medium screens and up -->
+      <aside class="col-12 md:col-4">
+        <div class="side-card mb-4">
+          <h2 class="h5">Project Details</h2>
+          <dl class="meta-list">
+            <dt>Date</dt>
+            <dd>May – August 2026</dd>
+            <dt>Category</dt>
+            <dd>Web Design · Consulting</dd>
+            <dt>Tools</dt>
+            <dd>Wix, YouTube &amp; Instagram embeds, online payment</dd>
+            <dt>Client</dt>
+            <dd>Turtle Island Charity</dd>
+          </dl>
+        </div>
+
+        <!-- Custom CSS Grid block (see .stats-grid in style.css) -->
+        <div class="side-card">
+          <h2 class="h5">At a Glance</h2>
+          <div class="stats-grid">
+            <div class="stat"><span class="stat-number">4</span><span class="stat-label">Team members</span></div>
+            <div class="stat"><span class="stat-number">2</span><span class="stat-label">Pages I redesigned</span></div>
+            <div class="stat"><span class="stat-number">10</span><span class="stat-label">Timeline events</span></div>
+            <div class="stat"><span class="stat-number">4</span><span class="stat-label">Ways to support</span></div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Shared footer: custom Flexbox layout (see style.css) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Mei Lun Tan</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="mailto:meilun.tan@mail.utoronto.ca">Email</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
