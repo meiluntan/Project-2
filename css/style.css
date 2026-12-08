@@ -9,7 +9,7 @@
     --grey: #6B7280;
     --border: #E4E7EC;
     --light-blue: #9AE6FF;
-    --bs-primary-bg-subtle: #E4EAFD;
+    --bs-primary-bg-subtle: var(--light-blue);
 
     /* spacing and radius */ 
     --radius: 20px;
