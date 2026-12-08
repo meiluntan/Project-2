@@ -9,6 +9,7 @@
     --grey: #6B7280;
     --border: #E4E7EC;
     --light-blue: #9AE6FF;
+    --bs-primary-bg-subtle: #E4EAFD;
 
     /* spacing and radius */ 
     --radius: 20px;
@@ -33,6 +34,7 @@
   --bs-primary-fg: var(--light-blue);
   --bs-primary-border: var(--light-blue);
   --bs-primary-contrast: var(--navy);
+  --bs-primary-bg-subtle: #24305A; 
 }
 
 body {
