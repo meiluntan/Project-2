@@ -200,3 +200,9 @@ summary:focus-visible {
   object-fit: contain;
   background-color: #FFFFFF;
 }
+
+/* Lead text inside the navy blue title box: light so it stays readable */
+.hero .lead-text{
+  color: #D3D8E4;
+  margin-bottom: 0;
+}
