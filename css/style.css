@@ -209,3 +209,13 @@ summary:focus-visible {
   color: #D3D8E4;
   margin-bottom: 0;
 }
+
+/* Safari fix: make the phone/tablet menu drawer fill the screen height */
+@media (max-width: 1023px) {
+  #navDrawer[open] {
+    top: var(--bs-drawer-inset);
+    bottom: var(--bs-drawer-inset);
+    height: calc(100vh - 2 * var(--bs-drawer-inset));
+    max-height: none;
+  }
+}
