@@ -98,6 +98,12 @@ summary:focus-visible {
   overflow: hidden;
 }
 
+/* Make every card image the same shape */
+.card-img-top {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
 /* card meta row: custom flexbox (category on the left, year on the right) */
 .card-meta {
   display: flex;
