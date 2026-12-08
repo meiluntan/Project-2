@@ -187,3 +187,16 @@ summary:focus-visible {
 .social-links a {
   color: inherit;
 }
+
+/* Hide the project dialog completely when it is closed, so it does not leave empty space below the footer */
+.dialog:not([open]) {
+  display: none;
+}
+
+/* case study screenshots: same size, nothing cropped or stretched */
+.case-img{
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background-color: #FFFFFF;
+}
