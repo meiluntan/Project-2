@@ -6,13 +6,13 @@
     --navy: #121b3b;
     --bg: #f5f7fb;
     --surface: #FFFFFF;
-    ---grey: #6B7280;
+    --grey: #6B7280;
     --border: #E4E7EC;
     --light-blue: #9AE6FF;
 
     /* spacing and radius */ 
     --radius: 20px;
-    --space-md: 24;
+    --space-md: 24px;
     --space-lg: 32px;
 
     /* override Bootstrap's primary theme with navy */
