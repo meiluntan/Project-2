@@ -43,9 +43,9 @@
     </nav>
   </header>
 
-  <main class="container py-5">
+    <main class="container py-5">
 
-    <!-- Title and lead text -->
+    <!-- Title and lead text: navy box (.hero) -->
     <section class="hero mb-4">
       <h1>Turtle Island Charity: Website Redevelopment Project</h1>
       <p class="lead-text">A consulting project focused on redesigning Turtle Island Charity's website to improve user experience, strengthen digital engagement, and better communicate its mission.</p>
@@ -56,66 +56,69 @@
       <!-- Main content: 8 columns on medium screens and up -->
       <article class="col-12 md:col-8">
 
-        <section class="mb-5">
-          <h2>Project Challenge &amp; Solution</h2>
-          <p>Turtle Island Charity's website relied on dense text, which made its mandate and engagement opportunities difficult to find. The client wanted a professional, approachable redesign with real community imagery and content that is easy to scan.</p>
-          <p>Our consulting team divided the redesign by page, and I redesigned two pages:</p>
-          <ul>
-            <li><strong>Reconciliation Mandate:</strong> a concise mandate summary, an interactive timeline of ten key events (1497–2026), and a closing call-to-action section.</li>
-            <li><strong>ReconciliACTION:</strong> four ways to support the charity, financial and non-financial contribution sections, impact statistics, and a "Community Voices" testimonial carousel.</li>
-          </ul>
-        </section>
+        <!-- White card 1: challenge, images and results -->
+        <div class="content-card">
 
-        <!-- Media: two screenshots side by side on small screens and up -->
-        <section class="row g-3 mb-5">
-          <div class="col-12 sm:col-6">
-            <img src="images/timeline.png" class="case-img rounded border" alt="Interactive timeline on the redesigned Reconciliation Mandate page">
-          </div>
-          <div class="col-12 sm:col-6">
-            <img src="images/statistics.png" class="case-img rounded border" alt="Impact statistics section on the redesigned ReconciliACTION page">
-          </div>
-        </section>
-
-        <section>
-          <h2>Results &amp; Key Outcomes</h2>
-          <ul>
-            <li><strong>Launched on schedule:</strong> the redesigned website went live at the final client meeting, fully optimized for desktop and mobile.</li>
-            <li><strong>Refined through client feedback:</strong> both pages went through several iterations, based on by feedback provided from bi-weekly client meetings.</li>
-          </ul>
-
-          <!-- Extra text shown or hidden by the Read more button (js/main.js) -->
-          <div id="moreText" hidden>
+          <section class="mb-5">
+            <h2>Project Challenge &amp; Solution</h2>
+            <p>Turtle Island Charity's website relied on dense text, which made its mandate and engagement opportunities difficult to find. The client wanted a professional, approachable redesign with real community imagery and content that is easy to scan.</p>
+            <p>Our consulting team divided the redesign by page, and I redesigned two pages:</p>
             <ul>
-              <li><strong>Delivered complete project documentation:</strong> research-based design recommendations, a consolidated report of every prototype version, and Gantt charts comparing the original and final timelines.</li>
+              <li><strong>Reconciliation Mandate:</strong> a concise mandate summary, an interactive timeline of ten key events (1497–2026), and a closing call-to-action section.</li>
+              <li><strong>ReconciliACTION:</strong> four ways to support the charity, financial and non-financial contribution sections, impact statistics, and a "Community Voices" testimonial carousel.</li>
             </ul>
-          </div>
-          <button type="button" class="btn-outline theme-primary btn-sm" id="readMoreBtn" aria-expanded="false" aria-controls="moreText">Read more</button>
-        </section>
-      
-      </div>
+          </section>
 
-      <!-- White card 2: FAQ accordion (bootstrap 6 uses native details and summary) -->
-      <div class="content-card mt-4"
-        <section>
-          <h2>FAQ</h2>
-          <div class="accordion">
-            <details class="accordion-item" name="faq">
-              <summary class="accordion-header">What was my role?</summary>
-              <div class="accordion-body">I was the team lead on a four-person student consulting team, and I redesigned the Reconciliation Mandate and ReconciliACTION pages.</div>
-            </details>
-            <details class="accordion-item" name="faq">
-              <summary class="accordion-header">Which tools did we use?</summary>
-              <div class="accordion-body">The client's website is built on Wix, so we designed and built the new pages directly in Wix.</div>
-            </details>
-            <details class="accordion-item" name="faq">
-              <summary class="accordion-header">How did we work with the client?</summary>
-              <div class="accordion-body">We met with the client bi-weekly, moving from requirements gathering to building prototypes, then implementation and testing.</div>
-            </details>
-          </div>
-        </section>
-      </div>
-    
-    </article>
+          <!-- Media: two screenshots side by side on small screens and up -->
+          <section class="row g-3 mb-5">
+            <div class="col-12 sm:col-6">
+              <img src="images/timeline.png" class="case-img rounded border" alt="Interactive timeline on the redesigned Reconciliation Mandate page">
+            </div>
+            <div class="col-12 sm:col-6">
+              <img src="images/statistics.png" class="case-img rounded border" alt="Impact statistics section on the redesigned ReconciliACTION page">
+            </div>
+          </section>
+
+          <section>
+            <h2>Results &amp; Key Outcomes</h2>
+            <ul>
+              <li><strong>Launched on schedule:</strong> the redesigned website went live at the final client meeting, fully optimized for desktop and mobile.</li>
+              <li><strong>Refined through client feedback:</strong> both pages went through several iterations, based on feedback from bi-weekly client meetings.</li>
+            </ul>
+
+            <!-- Extra text shown or hidden by the Read more button (js/main.js) -->
+            <div id="moreText" hidden>
+              <ul>
+                <li><strong>Delivered complete project documentation:</strong> research-based design recommendations, a consolidated report of every prototype version, and Gantt charts comparing the original and final timelines.</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-outline theme-primary btn-sm" id="readMoreBtn" aria-expanded="false" aria-controls="moreText">Read more</button>
+          </section>
+
+        </div>
+
+        <!-- White card 2: FAQ accordion (Bootstrap 6 uses native details and summary) -->
+        <div class="content-card mt-4">
+          <section>
+            <h2>FAQ</h2>
+            <div class="accordion">
+              <details class="accordion-item" name="faq">
+                <summary class="accordion-header">What was my role?</summary>
+                <div class="accordion-body">I was the team lead on a four-person student consulting team, and I redesigned the Reconciliation Mandate and ReconciliACTION pages.</div>
+              </details>
+              <details class="accordion-item" name="faq">
+                <summary class="accordion-header">Which tools did we use?</summary>
+                <div class="accordion-body">The client's website is built on Wix, so we designed and built the new pages directly in Wix.</div>
+              </details>
+              <details class="accordion-item" name="faq">
+                <summary class="accordion-header">How did we work with the client?</summary>
+                <div class="accordion-body">We met with the client bi-weekly, moving from requirements gathering to building prototypes, then implementation and testing.</div>
+              </details>
+            </div>
+          </section>
+        </div>
+
+      </article>
 
       <!-- Sidebar: 4 columns on medium screens and up -->
       <aside class="col-12 md:col-4">
@@ -125,7 +128,7 @@
             <dt>Date</dt>
             <dd>May to August 2026</dd>
             <dt>Category</dt>
-            <dd>Web Design & Consulting</dd>
+            <dd>Web Design &amp; Consulting</dd>
             <dt>Tools</dt>
             <dd>Wix, YouTube &amp; Instagram embeds, online payment</dd>
             <dt>Client</dt>

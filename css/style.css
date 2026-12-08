@@ -84,7 +84,8 @@ summary:focus-visible {
 }
 
 .about-card,
-.side-card {
+.side-card,
+.content-card {
   padding: var(--space-md);
   background-color: var(--surface);
   border: 1px solid var(--border);
