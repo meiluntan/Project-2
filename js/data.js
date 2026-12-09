@@ -5,7 +5,7 @@ const projects = [
         id: 1,
         title: "Turtle Island Charity",
         category: "Web Design",
-        description: "Website redevelopment for a indigenous nonprofit organization in Canada, from stakeholder research to a new site structure.",
+        description: "Website redevelopment for an indigenous nonprofit organization in Canada, from stakeholder research to a new site structure.",
         image: "images/pic1.jpg",
         year: 2026,
         skills: ["Consulting", "Wix", "UX"]
